@@ -1,37 +1,5 @@
 [
  {
-  "headline": "OpenAI unifies ChatGPT usage limits",
-  "ts": 1795659929.9683876
- },
- {
-  "headline": "FCC approves SpaceX plan for satellite data centers",
-  "ts": 1795659929.9683876
- },
- {
-  "headline": "Amazon and Meta discuss lifting AI shopping block",
-  "ts": 1795659929.9683876
- },
- {
-  "headline": "New York bans AI chatbot toys for children",
-  "ts": 1795659929.9683876
- },
- {
-  "headline": "State officials challenge Character.AI chat log sale",
-  "ts": 1795659929.9683876
- },
- {
-  "headline": "Walmart brings Black Friday offers to Meta Muse",
-  "ts": 1795659929.9683876
- },
- {
-  "headline": "S&P considers credit downgrade for Nvidia",
-  "ts": 1795659929.9683876
- },
- {
-  "headline": "Patent rejected for Google custom AI video feeds",
-  "ts": 1795659929.9683876
- },
- {
   "headline": "Nvidia pauses server shipments to Southeast Asia",
   "ts": 1795746353.4536335
  },
@@ -62,5 +30,25 @@
  {
   "headline": "Android users build custom widgets with vibe coding",
   "ts": 1795856163.9808455
+ },
+ {
+  "headline": "Hidden malware found in Hugging Face GGUF models",
+  "ts": 1795942006.1162364
+ },
+ {
+  "headline": "Samsung tests changing photo angles after taking shots",
+  "ts": 1795942006.1162364
+ },
+ {
+  "headline": "OpenAI countersues Apple over vendor pressure",
+  "ts": 1795942006.1162364
+ },
+ {
+  "headline": "Anthropic denies Claude is trained to sabotage work",
+  "ts": 1795942006.1162364
+ },
+ {
+  "headline": "Sakana AI aims to boost Japan industrial strength",
+  "ts": 1795942006.1162364
  }
 ]

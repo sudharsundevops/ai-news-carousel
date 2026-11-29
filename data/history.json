@@ -1,5 +1,4 @@
 {
- "http://ricapar.net/ClawDOS/": 1795313923.8714375,
  "https://arstechnica.com/security/2026/11/amazon-says-hackers-ai-agents-found-and-exploited-0-day-with-little-human-input/": 1795573582.5921454,
  "https://betterdatacenterproject.com/2026/11/16/how-ai-is-powered-a-breakdown-of-byop-and-grid-power/": 1795400584.8206842,
  "https://deepmind.google/blog/finding-faster-quantum-algorithms-with-agents-and-formal-verification/": 1795487087.025874,
@@ -7,11 +6,10 @@
  "https://drmahfouz.substack.com/p/woman-evicted-after-landlords-ai": 1795856163.9806507,
  "https://generativehistory.substack.com/p/gpt-62-astra-solves-a-historical": 1795856163.9806507,
  "https://github.com/gulivan/worker755": 1795400584.8206842,
+ "https://malspark.com/blog/malicious-gguf-models-hugging-face/": 1795942006.1159332,
  "https://openai.com/index/gpt-6-models-demonstrate-intrinsic-protein-design-capabilities": 1795573582.5921454,
  "https://openai.com/index/introducing-shirudo": 1795487087.025874,
  "https://openai.com/index/perplexity-and-intelligence": 1795400584.8206842,
- "https://techcrunch.com/2026/11/21/is-selling-an-ai-version-of-your-face-to-this-microdrama-startup-the-future-of-hollywood/": 1795313923.8714375,
- "https://techcrunch.com/2026/11/21/signal-restricts-mobile-screenshots-as-it-confronts-existential-threat-of-ai-surveillance/": 1795313923.8714375,
  "https://techcrunch.com/2026/11/22/how-notable-capital-gic-and-baillie-gifford-bet-big-on-anthropic-before-its-ipo/": 1795400584.8206842,
  "https://techcrunch.com/2026/11/22/openais-chief-scientist-has-thoughts-on-how-to-limit-ai-development/": 1795400584.8206842,
  "https://techcrunch.com/2026/11/23/amazon-snaps-up-decarts-ai-optimization-tech-for-7-5b-as-it-prepares-to-sell-trainium-chips/": 1795487087.025874,
@@ -32,6 +30,9 @@
  "https://techcrunch.com/2026/11/25/state-ags-fight-character-ais-plan-to-auction-off-users-private-chats/": 1795659929.9681983,
  "https://techcrunch.com/2026/11/25/want-to-buy-your-kid-an-ai-toy-this-christmas-not-in-new-york/": 1795659929.9681983,
  "https://techcrunch.com/2026/11/26/nvidia-hits-pause-on-chip-shipments-to-southeast-asia/": 1795746353.4534569,
+ "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/": 1795942006.1159332,
+ "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/": 1795942006.1159332,
+ "https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/": 1795942006.1159332,
  "https://techstackups.com/articles/google-workspace-ai-agents-mcp/": 1795746353.4534569,
  "https://twitter.com/thsottiaux/status/2125784147889393806": 1795746353.4534569,
  "https://www.gpupartner.com/blog/beginners-guide-local-ai-inkling-qwen-unsloth": 1795400584.8206842,
@@ -45,6 +46,6 @@
  "https://www.theverge.com/gadgets/1040357/nothing-ear-note-earbuds-ai-recording": 1795487087.025874,
  "https://www.theverge.com/games/1039770/binding-of-isaac-ai-music": 1795400584.8206842,
  "https://www.theverge.com/science/1042278/spacex-fcc-starmind-ai-space-data-centers": 1795659929.9681983,
- "https://www.theverge.com/tech/1039554/un-regulations-killer-robots": 1795313923.8714375,
- "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": 1795856163.9806507
+ "https://www.theverge.com/tech/1041801/android-intelligence-create-my-widget-gemini": 1795856163.9806507,
+ "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera": 1795942006.1159332
 }
