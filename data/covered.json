@@ -1,21 +1,5 @@
 [
  {
-  "headline": "Nvidia pauses server shipments to Southeast Asia",
-  "ts": 1795746353.4536335
- },
- {
-  "headline": "Google requires AI agents to use its MCP servers",
-  "ts": 1795746353.4536335
- },
- {
-  "headline": "OpenAI reduces usage caps for GPT-6.2",
-  "ts": 1795746353.4536335
- },
- {
-  "headline": "Developers launch AMD-specific fork of llama.cpp",
-  "ts": 1795746353.4536335
- },
- {
   "headline": "Woman evicted after AI gives wrong rent advice",
   "ts": 1795856163.9808455
  },
@@ -50,5 +34,25 @@
  {
   "headline": "Sakana AI aims to boost Japan industrial strength",
   "ts": 1795942006.1162364
+ },
+ {
+  "headline": "Indian AI coding startup Rocket is shutting down",
+  "ts": 1796032406.9527955
+ },
+ {
+  "headline": "Nvidia CEO Jensen Huang to testify before US Congress",
+  "ts": 1796032406.9527955
+ },
+ {
+  "headline": "US federal cases trace Nvidia chips to China",
+  "ts": 1796032406.9527955
+ },
+ {
+  "headline": "Nvidia reportedly cuts Q4 gaming GPU supply",
+  "ts": 1796032406.9527955
+ },
+ {
+  "headline": "Startups work on smart contact lenses and bandages",
+  "ts": 1796032406.9527955
  }
 ]
