@@ -1,21 +1,5 @@
 [
  {
-  "headline": "Woman evicted after AI gives wrong rent advice",
-  "ts": 1795856163.9808455
- },
- {
-  "headline": "GPT 6.2 Astra solves a historical mystery",
-  "ts": 1795856163.9808455
- },
- {
-  "headline": "Mathematicians fear AI may render encryption obsolete",
-  "ts": 1795856163.9808455
- },
- {
-  "headline": "Android users build custom widgets with vibe coding",
-  "ts": 1795856163.9808455
- },
- {
   "headline": "Hidden malware found in Hugging Face GGUF models",
   "ts": 1795942006.1162364
  },
@@ -54,5 +38,17 @@
  {
   "headline": "Startups work on smart contact lenses and bandages",
   "ts": 1796032406.9527955
+ },
+ {
+  "headline": "Apple partners with news publishers to upgrade Siri AI",
+  "ts": 1796146356.2893038
+ },
+ {
+  "headline": "Amazon introduces AI-native Docs, Sheets, and Slides",
+  "ts": 1796146356.2893038
+ },
+ {
+  "headline": "Google reverses controversial AI training data policy",
+  "ts": 1796146356.2893038
  }
 ]
