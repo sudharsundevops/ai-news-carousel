@@ -1,25 +1,5 @@
 [
  {
-  "headline": "Hidden malware found in Hugging Face GGUF models",
-  "ts": 1795942006.1162364
- },
- {
-  "headline": "Samsung tests changing photo angles after taking shots",
-  "ts": 1795942006.1162364
- },
- {
-  "headline": "OpenAI countersues Apple over vendor pressure",
-  "ts": 1795942006.1162364
- },
- {
-  "headline": "Anthropic denies Claude is trained to sabotage work",
-  "ts": 1795942006.1162364
- },
- {
-  "headline": "Sakana AI aims to boost Japan industrial strength",
-  "ts": 1795942006.1162364
- },
- {
   "headline": "Indian AI coding startup Rocket is shutting down",
   "ts": 1796032406.9527955
  },
@@ -50,5 +30,45 @@
  {
   "headline": "Google reverses controversial AI training data policy",
   "ts": 1796146356.2893038
+ },
+ {
+  "headline": "OpenAI lowers price for Dots AI agent",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Google introduces Gemini 4 voice model",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "AWS brings Anthropic Claude on-premises",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Anthropic releases dedicated Claude Apple Watch app",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Meta launches Muse Charm AI gadget",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Instagram restricts unlabeled realistic AI images",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Motional launches driverless robotaxis in Las Vegas",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Reliance Jio and Accenture partner on AI venture",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Perplexity blocks autonomous hacker attack",
+  "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Bankrupt Character.AI faces user data sale",
+  "ts": 1796251732.6240537
  }
 ]
