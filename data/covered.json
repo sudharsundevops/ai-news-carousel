@@ -1,25 +1,5 @@
 [
  {
-  "headline": "Indian AI coding startup Rocket is shutting down",
-  "ts": 1796032406.9527955
- },
- {
-  "headline": "Nvidia CEO Jensen Huang to testify before US Congress",
-  "ts": 1796032406.9527955
- },
- {
-  "headline": "US federal cases trace Nvidia chips to China",
-  "ts": 1796032406.9527955
- },
- {
-  "headline": "Nvidia reportedly cuts Q4 gaming GPU supply",
-  "ts": 1796032406.9527955
- },
- {
-  "headline": "Startups work on smart contact lenses and bandages",
-  "ts": 1796032406.9527955
- },
- {
   "headline": "Apple partners with news publishers to upgrade Siri AI",
   "ts": 1796146356.2893038
  },
@@ -70,5 +50,45 @@
  {
   "headline": "Bankrupt Character.AI faces user data sale",
   "ts": 1796251732.6240537
+ },
+ {
+  "headline": "Nvidia CEO Jensen Huang faces Senate grilling over smuggling",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "Tech giants urge urgent upgrade to post-quantum encryption",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "Google introduces Pillowfort AI tool for building games",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "Amazon bans unapproved AI toys over child safety",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "Google Gemini API gets mid-conversation instructions preview",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "Dew launches AI agent web browser for Mac",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "Cybersecurity startup Aikido hits 4 billion dollar valuation",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "AI coding platforms integrate Google Ads for monetization",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "AI posts on LinkedIn rise despite platform rules",
+  "ts": 1796349708.3830774
+ },
+ {
+  "headline": "Intuit and OpenAI build NightFalcon security tool",
+  "ts": 1796349708.3830774
  }
 ]
