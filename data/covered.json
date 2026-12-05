@@ -1,17 +1,5 @@
 [
  {
-  "headline": "Apple partners with news publishers to upgrade Siri AI",
-  "ts": 1796146356.2893038
- },
- {
-  "headline": "Amazon introduces AI-native Docs, Sheets, and Slides",
-  "ts": 1796146356.2893038
- },
- {
-  "headline": "Google reverses controversial AI training data policy",
-  "ts": 1796146356.2893038
- },
- {
   "headline": "OpenAI lowers price for Dots AI agent",
   "ts": 1796251732.6240537
  },
@@ -90,5 +78,41 @@
  {
   "headline": "Intuit and OpenAI build NightFalcon security tool",
   "ts": 1796349708.3830774
+ },
+ {
+  "headline": "OpenAI revenue hovers at $50B amid model billing issues",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "TSMC adds $100B to Arizona chip factory investment",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "DoorDash systems breached using automated AI tools",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "OpenAI restricts access for external safety evaluators",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "OpenAI offers discounted ChatGPT Enterprise to California agencies",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "OpenAI paper claims to disprove Poincaré conjecture",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "Nvidia points to internal management tone in SEC filing",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "LLM generates 3D Commodore 64 game in assembly",
+  "ts": 1796461429.5647633
+ },
+ {
+  "headline": "Military AI startup collapses amid co-founder lawsuit",
+  "ts": 1796461429.5647633
  }
 ]
