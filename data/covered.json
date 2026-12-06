@@ -1,45 +1,5 @@
 [
  {
-  "headline": "OpenAI lowers price for Dots AI agent",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Google introduces Gemini 4 voice model",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "AWS brings Anthropic Claude on-premises",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Anthropic releases dedicated Claude Apple Watch app",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Meta launches Muse Charm AI gadget",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Instagram restricts unlabeled realistic AI images",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Motional launches driverless robotaxis in Las Vegas",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Reliance Jio and Accenture partner on AI venture",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Perplexity blocks autonomous hacker attack",
-  "ts": 1796251732.6240537
- },
- {
-  "headline": "Bankrupt Character.AI faces user data sale",
-  "ts": 1796251732.6240537
- },
- {
   "headline": "Nvidia CEO Jensen Huang faces Senate grilling over smuggling",
   "ts": 1796349708.3830774
  },
@@ -114,5 +74,33 @@
  {
   "headline": "Military AI startup collapses amid co-founder lawsuit",
   "ts": 1796461429.5647633
+ },
+ {
+  "headline": "YouTube cuts subscription payouts for fully AI music",
+  "ts": 1796547134.7574968
+ },
+ {
+  "headline": "Mistral releases Vibe coding agent for large codebases",
+  "ts": 1796547134.7574968
+ },
+ {
+  "headline": "AI cyberattack compromises Canadian defence systems",
+  "ts": 1796547134.7574968
+ },
+ {
+  "headline": "Brazil bills Google over fake AI doctors on YouTube",
+  "ts": 1796547134.7574968
+ },
+ {
+  "headline": "OpenAI releases filesystem tools for Model Context Protocol",
+  "ts": 1796547134.7574968
+ },
+ {
+  "headline": "Pioneer Works faces backlash for hosting Palantir party",
+  "ts": 1796547134.7574968
+ },
+ {
+  "headline": "Odyssey CEO outlines AI world models for robotics",
+  "ts": 1796547134.7574968
  }
 ]
