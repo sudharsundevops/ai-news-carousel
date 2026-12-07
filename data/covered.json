@@ -1,45 +1,5 @@
 [
  {
-  "headline": "Nvidia CEO Jensen Huang faces Senate grilling over smuggling",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "Tech giants urge urgent upgrade to post-quantum encryption",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "Google introduces Pillowfort AI tool for building games",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "Amazon bans unapproved AI toys over child safety",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "Google Gemini API gets mid-conversation instructions preview",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "Dew launches AI agent web browser for Mac",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "Cybersecurity startup Aikido hits 4 billion dollar valuation",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "AI coding platforms integrate Google Ads for monetization",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "AI posts on LinkedIn rise despite platform rules",
-  "ts": 1796349708.3830774
- },
- {
-  "headline": "Intuit and OpenAI build NightFalcon security tool",
-  "ts": 1796349708.3830774
- },
- {
   "headline": "OpenAI revenue hovers at $50B amid model billing issues",
   "ts": 1796461429.5647633
  },
@@ -102,5 +62,29 @@
  {
   "headline": "Odyssey CEO outlines AI world models for robotics",
   "ts": 1796547134.7574968
+ },
+ {
+  "headline": "Apple may build App Store for AI agents",
+  "ts": 1796637014.4770045
+ },
+ {
+  "headline": "Vibe-coding startup Anything shuts down",
+  "ts": 1796637014.4770045
+ },
+ {
+  "headline": "OpenAI CFO clarifies $3B ad run rate claim",
+  "ts": 1796637014.4770045
+ },
+ {
+  "headline": "Claude uses customer tokens for bug reports",
+  "ts": 1796637014.4770045
+ },
+ {
+  "headline": "NSA considers restrictions on AI cryptography work",
+  "ts": 1796637014.4770045
+ },
+ {
+  "headline": "US Attorney General defends Nvidia against criminal claims",
+  "ts": 1796637014.4770045
  }
 ]
