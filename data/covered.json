@@ -1,29 +1,5 @@
 [
  {
-  "headline": "Apple may build App Store for AI agents",
-  "ts": 1796637014.4770045
- },
- {
-  "headline": "Vibe-coding startup Anything shuts down",
-  "ts": 1796637014.4770045
- },
- {
-  "headline": "OpenAI CFO clarifies $3B ad run rate claim",
-  "ts": 1796637014.4770045
- },
- {
-  "headline": "Claude uses customer tokens for bug reports",
-  "ts": 1796637014.4770045
- },
- {
-  "headline": "NSA considers restrictions on AI cryptography work",
-  "ts": 1796637014.4770045
- },
- {
-  "headline": "US Attorney General defends Nvidia against criminal claims",
-  "ts": 1796637014.4770045
- },
- {
   "headline": "Tech giants team up to connect AI agents across platforms",
   "ts": 1796731068.6143959
  },
@@ -98,5 +74,45 @@
  {
   "headline": "Roblox brings AI game-creation tool Build to US",
   "ts": 1796820668.9421785
+ },
+ {
+  "headline": "Google launches new Gemini work agent and minis",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "Anthropic introduces new explore page for shared artifacts",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "AgentPhone gives AI agents their own phone numbers",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "Conduct valuation jumps as enterprise coding tools surge",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "Valkai hits unicorn status after major funding round",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "Hercules raises funding to bring vibe coding to businesses",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "OpenAI adds new ChatGPT interventions for violence risks",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "Google DeepMind maps internal cell wiring with AlphaFold",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "World Mechanics launches to peer inside robot AI models",
+  "ts": 1796916421.9826736
+ },
+ {
+  "headline": "Sunflower AI email app secures seed funding",
+  "ts": 1796916421.9826736
  }
 ]
