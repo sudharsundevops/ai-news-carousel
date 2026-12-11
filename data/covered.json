@@ -1,41 +1,5 @@
 [
  {
-  "headline": "Tech giants team up to connect AI agents across platforms",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "New York Times sues SpaceX over Grok copyright infringement",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "Tidal purges millions of unplayed AI-generated songs",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "Cohere updates transcription model and launches nano version",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "Instinct and DoorDash partner for agent-led food deliveries",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "Inco raises forty five million dollars for AI inference speed",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "New York City schools shut off AI features in Google Search",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "Paradox admits to AI-assisted writing for Crusader Kings three",
-  "ts": 1796731068.6143959
- },
- {
-  "headline": "Secret Nvidia and Beijing deal helped Chinese labs catch up",
-  "ts": 1796731068.6143959
- },
- {
   "headline": "Google unveils Nano Banana 3 image model with layers",
   "ts": 1796820668.9421785
  },
@@ -114,5 +78,45 @@
  {
   "headline": "Sunflower AI email app secures seed funding",
   "ts": 1796916421.9826736
+ },
+ {
+  "headline": "Google launches Gemini Transcribe inside its app",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Gemini in Chrome now automates saved skills",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Apple smart display adds third-party AI assistants",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "US bills target open AI with strict controls",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Nvidia to keep system ownership to stop smuggling",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Google expands code-free game creator Playground globally",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Instinct AI agent joins Google Messages via RCS",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Google upgrades Gemini Notebook to reduce hallucinations",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Chamberlain rolls back policy training AI on data",
+  "ts": 1797006289.275212
+ },
+ {
+  "headline": "Senior Google engineer resigns over AI safety",
+  "ts": 1797006289.275212
  }
 ]
