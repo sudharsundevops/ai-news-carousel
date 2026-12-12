@@ -1,45 +1,5 @@
 [
  {
-  "headline": "Google unveils Nano Banana 3 image model with layers",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "Canva launches Cora AI agent for multi-platform design",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "Anthropic blocks Claude from breaking internet cryptography",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "Nothing debuts Ear Note notetaking earbuds for AI productivity",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "Pokémon Go creator unveils Vega 3D mapping AI",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "New York reforms regulations using AI tools",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "Quiver debuts AI-powered app for topic news filtering",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "Concept raises $18M to build coworker AI agents",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "SuperNori launches family life management AI agent",
-  "ts": 1796820668.9421785
- },
- {
-  "headline": "Roblox brings AI game-creation tool Build to US",
-  "ts": 1796820668.9421785
- },
- {
   "headline": "Google launches new Gemini work agent and minis",
   "ts": 1796916421.9826736
  },
@@ -118,5 +78,29 @@
  {
   "headline": "Senior Google engineer resigns over AI safety",
   "ts": 1797006289.275212
+ },
+ {
+  "headline": "OpenAI launches GPT-6.3 Astra model",
+  "ts": 1797089800.2192187
+ },
+ {
+  "headline": "Google SynthID Detector adds C2PA metadata support",
+  "ts": 1797089800.2192187
+ },
+ {
+  "headline": "Elizabeth Warren seeks strict legal rules for AI",
+  "ts": 1797089800.2192187
+ },
+ {
+  "headline": "Karman raises $320 million for data center cooling",
+  "ts": 1797089800.2192187
+ },
+ {
+  "headline": "Google DeepMind launches AI tools for power grids",
+  "ts": 1797089800.2192187
+ },
+ {
+  "headline": "Hyprlabs builds shape-shifting delivery robot",
+  "ts": 1797089800.2192187
  }
 ]
