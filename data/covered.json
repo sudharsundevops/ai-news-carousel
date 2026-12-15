@@ -1,69 +1,5 @@
 [
  {
-  "headline": "Google launches Gemini Transcribe inside its app",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Gemini in Chrome now automates saved skills",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Apple smart display adds third-party AI assistants",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "US bills target open AI with strict controls",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Nvidia to keep system ownership to stop smuggling",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Google expands code-free game creator Playground globally",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Instinct AI agent joins Google Messages via RCS",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Google upgrades Gemini Notebook to reduce hallucinations",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Chamberlain rolls back policy training AI on data",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "Senior Google engineer resigns over AI safety",
-  "ts": 1797006289.275212
- },
- {
-  "headline": "OpenAI launches GPT-6.3 Astra model",
-  "ts": 1797089800.2192187
- },
- {
-  "headline": "Google SynthID Detector adds C2PA metadata support",
-  "ts": 1797089800.2192187
- },
- {
-  "headline": "Elizabeth Warren seeks strict legal rules for AI",
-  "ts": 1797089800.2192187
- },
- {
-  "headline": "Karman raises $320 million for data center cooling",
-  "ts": 1797089800.2192187
- },
- {
-  "headline": "Google DeepMind launches AI tools for power grids",
-  "ts": 1797089800.2192187
- },
- {
-  "headline": "Hyprlabs builds shape-shifting delivery robot",
-  "ts": 1797089800.2192187
- },
- {
   "headline": "Classic video games can derail AI cyberattacks",
   "ts": 1797172015.654745
  },
@@ -106,5 +42,45 @@
  {
   "headline": "Stack Overflow CEO insists platform is thriving",
   "ts": 1797262990.0151305
+ },
+ {
+  "headline": "OpenAI launches Skydive for macOS desktop app",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Google rolls out free Gemini Agent in app",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Claude lets users generate custom phone widgets",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Google announces Lyria 4 music generation model",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "UK regulator forces WhatsApp to allow rival AI agents",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Apple releases iOS 27.3 with Siri AI expansions",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Wikipedia hardware costs triple amid AI scraping pressure",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Perplexity raises funding at $35 billion valuation",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Hugging Face launches Diffusers.js for browser AI",
+  "ts": 1797366047.754288
+ },
+ {
+  "headline": "Meesho automates low-risk code reviews with GPT-6.1",
+  "ts": 1797366047.754288
  }
 ]
