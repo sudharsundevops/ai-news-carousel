@@ -1,25 +1,5 @@
 [
  {
-  "headline": "Classic video games can derail AI cyberattacks",
-  "ts": 1797172015.654745
- },
- {
-  "headline": "OpenAI reveals energy footprint of ChatGPT queries",
-  "ts": 1797172015.654745
- },
- {
-  "headline": "OpenAI reportedly misses major revenue targets",
-  "ts": 1797172015.654745
- },
- {
-  "headline": "Ex-safety employees ask lawmakers to regulate AI",
-  "ts": 1797172015.654745
- },
- {
-  "headline": "Google reportedly pauses partnership with Mercor",
-  "ts": 1797172015.654745
- },
- {
   "headline": "AI writes public internet volume every 15 days",
   "ts": 1797262990.0151305
  },
@@ -82,5 +62,29 @@
  {
   "headline": "Meesho automates low-risk code reviews with GPT-6.1",
   "ts": 1797366047.754288
+ },
+ {
+  "headline": "Adobe adds toggle to disable generative AI in apps",
+  "ts": 1797492160.4025407
+ },
+ {
+  "headline": "Google settles with FTC to let schools disable AI",
+  "ts": 1797492160.4025407
+ },
+ {
+  "headline": "Google launches Titanium cyber security model",
+  "ts": 1797492160.4025407
+ },
+ {
+  "headline": "Meta brings Muse agent to smart glasses",
+  "ts": 1797492160.4025407
+ },
+ {
+  "headline": "Devin maker Cognition acquires security startup Zellic",
+  "ts": 1797492160.4025407
+ },
+ {
+  "headline": "State attorneys general target frontier AI development",
+  "ts": 1797492160.4025407
  }
 ]
