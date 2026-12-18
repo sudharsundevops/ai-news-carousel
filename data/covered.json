@@ -1,29 +1,5 @@
 [
  {
-  "headline": "AI writes public internet volume every 15 days",
-  "ts": 1797262990.0151305
- },
- {
-  "headline": "New malicious campaign targets active AI agents",
-  "ts": 1797262990.0151305
- },
- {
-  "headline": "Startups pay doctors to create AI clones",
-  "ts": 1797262990.0151305
- },
- {
-  "headline": "Meta planned mass book scanning for training",
-  "ts": 1797262990.0151305
- },
- {
-  "headline": "Anthropic surveys users on AI safety priorities",
-  "ts": 1797262990.0151305
- },
- {
-  "headline": "Stack Overflow CEO insists platform is thriving",
-  "ts": 1797262990.0151305
- },
- {
   "headline": "OpenAI launches Skydive for macOS desktop app",
   "ts": 1797366047.754288
  },
@@ -86,5 +62,45 @@
  {
   "headline": "State attorneys general target frontier AI development",
   "ts": 1797492160.4025407
+ },
+ {
+  "headline": "Mistral releases small open-weight Flash and Nano models",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "Lovable expands to native mobile app building",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "Claude desktop app adds system-wide voice dictation",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "Viral clips show GPT-6.3 Astra surveillance abilities",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "Thinking Machines previews real-time AI model",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "First-time Indian deep tech investments fall sharply",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "Meta releases Muse voice model to developers",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "Banks disclaim liability for automated AI actions",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "OpenAI delays launch of consumer smart speaker",
+  "ts": 1797575766.3197067
+ },
+ {
+  "headline": "Pocket reaches 600k sales ahead of agent launch",
+  "ts": 1797575766.3197067
  }
 ]
