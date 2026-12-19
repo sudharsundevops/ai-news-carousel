@@ -1,45 +1,5 @@
 [
  {
-  "headline": "OpenAI launches Skydive for macOS desktop app",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Google rolls out free Gemini Agent in app",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Claude lets users generate custom phone widgets",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Google announces Lyria 4 music generation model",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "UK regulator forces WhatsApp to allow rival AI agents",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Apple releases iOS 27.3 with Siri AI expansions",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Wikipedia hardware costs triple amid AI scraping pressure",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Perplexity raises funding at $35 billion valuation",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Hugging Face launches Diffusers.js for browser AI",
-  "ts": 1797366047.754288
- },
- {
-  "headline": "Meesho automates low-risk code reviews with GPT-6.1",
-  "ts": 1797366047.754288
- },
- {
   "headline": "Adobe adds toggle to disable generative AI in apps",
   "ts": 1797492160.4025407
  },
@@ -102,5 +62,45 @@
  {
   "headline": "Pocket reaches 600k sales ahead of agent launch",
   "ts": 1797575766.3197067
+ },
+ {
+  "headline": "OpenAI launches live video mode in ChatGPT",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "Google releases Gemini Helium to replace Hydrogen",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "ChatGPT brings Skydive voice control to Windows",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "Anthropic offers 100 million dollars for biology research",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "US regulators mandate antitrust reviews for reverse acquihires",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "EFF releases tool to remove search AI overviews",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "Google faces lawsuit over Gemini runaway advice",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "OpenAI reveals technical architecture behind Intelligent UI",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "Utility plans gas plants for Meta data center",
+  "ts": 1797660923.7128038
+ },
+ {
+  "headline": "OpenAI measures oversight of AI research agents",
+  "ts": 1797660923.7128038
  }
 ]
